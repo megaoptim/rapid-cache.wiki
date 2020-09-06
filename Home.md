@@ -14,7 +14,7 @@ On this wiki you can find various Tutorials and Frequently asked questions.
 10. [Wipe Clear Purge Terminology](https://github.com/megaoptim/rapid-cache/wiki/Wipe-Clear-Purge-Terminology)
 11. [Disabling Automatic Clear / Wipe Cache Routines](https://github.com/megaoptim/rapid-cache/wiki/Disabling-Automatic-Clear---Wipe-Cache-Routines)
 12. [Debugging Auto-Clear Routines](https://github.com/megaoptim/rapid-cache/wiki/Debugging-Auto-Clear-Routines)
-13. [How do I define a WordPress temp directory?](https://github.com/megaoptim/rapid-cache/wiki/Defining-custom-WordPress-temp-directory)
+13. [Defining custom WordPress temp directory](https://github.com/megaoptim/rapid-cache/wiki/Defining-custom-WordPress-temp-directory)
 14. [Dynamic Version Salts](https://github.com/megaoptim/rapid-cache/wiki/Dynamic-Version-Salts)
 15. [Developer Hooks](https://github.com/megaoptim/rapid-cache/wiki/Developer-Hooks)
 
