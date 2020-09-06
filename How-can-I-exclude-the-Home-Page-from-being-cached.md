@@ -17,7 +17,7 @@ To exclude only the home page, enter the following as a URI Exclusion:
 
 This pattern says to match any URI that starts and ends with a slash, which means that it's the home page.
 
-![URI Exclusion Patterns: Exclude Home Page](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/questions/20-1.png)
+![URI Exclusion Patterns: Exclude Home Page](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/questions/20-1.png)
 
 
 The Watered-down Regular Expression syntax is supported in several existing Rapid Cache features and makes it possible to fine-tune the Rapid Cache configuration to suit your needs. For more information on the Watered-Down Regular Expression Syntax, see [this Article](https://github.com/megaoptim/rapid-cache/wiki/Watered-Down-Regex-Syntax).

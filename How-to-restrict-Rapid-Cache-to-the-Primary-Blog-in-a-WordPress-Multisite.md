@@ -27,7 +27,7 @@ add_action('init', function()
 
 If you visit a Child Blog (while logged out of WordPress, as Logged-In User Caching is disabled by default) and "View Source" on one of the Child Blog pages, you should see a message like this at the bottom:
 
-![2015-03-28_13-05-41](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/questions/23-1.png)
+![2015-03-28_13-05-41](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/questions/23-1.png)
 
 This indicates that the MU-Plugin is working and limiting Rapid Cache to the Primary Blog.
 

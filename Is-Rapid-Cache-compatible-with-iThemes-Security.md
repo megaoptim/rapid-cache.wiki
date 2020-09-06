@@ -10,8 +10,8 @@ iThemes Security and other WordPress security plugins may log changes to your si
 
 This issue can be resolved in iThemes Security by excluding the cache directory from being monitored in the **WP Dashboard → Security → Settings → File Change Detection → Settings** section of iThemes Security.
 
-![iThemes Security: File Change Detection settings](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/questions/21-1.png)
+![iThemes Security: File Change Detection settings](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/questions/21-1.png)
 
 In the pop-up window, scroll down to the **Files and Folders List** section. Exclude files or folders by clicking the red minus next to the file or folder name. We suggest whitelisting `wp-content/cache/rapid-cache/`, or you could whitelist the entire cache directory; i.e., `wp-content/cache`.
 
-![iThemes Security: Files and Folders List](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/questions/21-2.png)
+![iThemes Security: Files and Folders List](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/questions/21-2.png)
