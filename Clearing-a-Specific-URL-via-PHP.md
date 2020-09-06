@@ -24,8 +24,6 @@ rapidcache_clear_url_cache('http://example.com/post/**');
 
 _Clears all URLs that begin with `http://example.com/post/`_
 
----
-
 ## Clearing a Specific WordPress Post/Page by ID
 
 ```php
