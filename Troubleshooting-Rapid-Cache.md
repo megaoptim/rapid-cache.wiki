@@ -40,4 +40,4 @@ Rapid Cache supports the Nginx web server. If you're having issues, here are a f
 
 See also: [Recommended Nginx Configuration for Rapid Cache](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/4-recommended-nginx-configuration-for-rapid-cache.md)
 
-![2016-03-11_07-45-39](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/7-1.png)
+![2016-03-11_07-45-39](/images/tutorials/7-1.png)

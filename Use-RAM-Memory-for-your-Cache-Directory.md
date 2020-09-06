@@ -25,7 +25,7 @@ It will remove disk I/O (i.e., writes/reads) from the caching equation altogethe
 
 See: **Dashboard → Rapid Cache → Cache Directory**
 
-![Cache Directory](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-1.png)
+![Cache Directory](/images/tutorials/3-1.png)
 
 ### Understanding Disk I/O (Input/Output = Writes/Reads)
 
@@ -61,7 +61,7 @@ Log into your server via SSH and type:
 $ df -h /dev/shm # Show stats for this device.
 ```
 
-![Quick view to /dev/shm](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-2.png)
+![Quick view to /dev/shm](/images/tutorials/3-2.png)
 
 _This shows the total amount of shared memory that my server has in `/dev/shm`: `970M`. By default, many Linux distros set this to exactly 50% of the total RAM available. I am currently using `0%` of this RAM._
 
@@ -78,13 +78,13 @@ This is the base directory for Rapid Cache. Inside this directory, Rapid Cache w
 My base cache directory for Rapid Cache is:
 `/var/www/website/wp-content/cache/rapid-cache`
 
-![2015-09-07_23-24-51](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-1.png)
+![2015-09-07_23-24-51](/images/tutorials/3-1.png)
 
 ---
 
 ### Step 3: Disable Rapid Cache Temporarily
 
-![2015-09-08_00-28-47](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-3.png)
+![2015-09-08_00-28-47](/images/tutorials/3-3.png)
 
 ---
 
@@ -160,7 +160,7 @@ $ mount -a
 $ df -h "$rapidcache_cache_dir" # Show stats for this new tmpfs.
 ```
 
-![Cache directory statistics after creation](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-4.png)
+![Cache directory statistics after creation](/images/tutorials/3-4.png)
 
 ---
 
@@ -168,7 +168,7 @@ $ df -h "$rapidcache_cache_dir" # Show stats for this new tmpfs.
 
 Your cache directory is now backed by RAM :-)
 
-![done](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-5.png)
+![done](/images/tutorials/3-5.png)
 
 ---
 
@@ -180,7 +180,7 @@ Once you've re-enabled Rapid Cache, give it a few minutes (or a few hours, depen
 $ df -h "$rapidcache_cache_dir"; # Show stats for this new tmpfs.
 ```
 
-![Working RAM cache directory](https://raw.githubusercontent.com/megaoptim/rapid-cache-kb/master/images/tutorials/3-6.png)
+![Working RAM cache directory](/images/tutorials/3-6.png)
 
 _**Note:** If you're checking stats after a previous session ended, the temporary `$rapidcache_cache_dir` variable may no longer exist. That's fine. However, to check stats you will need to run the command with the full path instead of the variable._
 
