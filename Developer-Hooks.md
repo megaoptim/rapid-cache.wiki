@@ -41,7 +41,7 @@ Rapid Cache is very extendible and supports various developer hooks. Here are so
     ```
    
    Read more abou this at:
-   - [Dynamic Version Salts](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/14-dynamic-version-salts.md)
+   - [Dynamic Version Salts](https://github.com/megaoptim/rapid-cache/wiki/Dynamic-Version-Salts)
  
 3. **Filter:** rapid_cache_wp_htaccess_nginx_notice
 
