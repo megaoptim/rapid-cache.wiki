@@ -1,5 +1,5 @@
 ### Menu
 
-* [https://github.com/megaoptim/rapid-cache/wiki](Home)
-* [https://github.com/megaoptim/rapid-cache/wiki/Report-Issue](Report Issue)
-* [https://github.com/megaoptim/rapid-cache/wiki/Support-Policy](Support Policy)
+* [Home](https://github.com/megaoptim/rapid-cache/wiki)
+* [Report Issue](https://github.com/megaoptim/rapid-cache/wiki/Report-Issue)
+* [Support Policy](https://github.com/megaoptim/rapid-cache/wiki/Support-Policy)
