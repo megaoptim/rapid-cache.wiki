@@ -19,7 +19,7 @@ If you see "Rapid Cache fully functional", then you know Rapid Cache is enabled 
 
 If you don't see any HTML Notes added by Rapid Cache but you do see several empty lines where you'd expect to the see the notes, then you could have another plugin or another service stripping out HTML Notes from your site. CloudFlare is known to do this when the "Minify" option is enabled, for example.
 
-[![Blank lines](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-3.jpg)](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-3.jpg)
+[![Blank lines](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-3.png)](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-3.png)
 
 This does not mean that Rapid Cache isn't working. It just means that the HTML Notes that Rapid Cache adds for informational purposes are being stripped out. If you want to verify that Rapid Cache is actually working, you can temporarily disable any other "HTML Compression" or "Minify" options that you're running.
 
