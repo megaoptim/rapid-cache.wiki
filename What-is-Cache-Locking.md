@@ -26,7 +26,7 @@ Rapid Cache supports two different locking techniques:
 
 - `sem_get()`; i.e., Semaphores. The benefits of this technique are speed, performance, and that its functionality is better suited to our use case; i.e., Semaphores are part of a system that is specifically designed for the sort of locking that we need. It is also (generally speaking) easier to work with across different types of filesystems. e.g., Hosting companies may choose to alter their implementation slightly to make Semaphores more reliable with a specific cloud-based architecture they use.
 
-  _In order to use `sem_get()`, your installation of PHP must be compiled with the System V Semaphore extension. See: [System V IPC family of functions](http://php.net/manual/en/intro.sem.php) and [installation instructions](http://php.net/manual/en/sem.installation.php). See also: [How do I change the cache locking type?](https://github.com/megaoptim/rapid-cache-kb/blob/master/questions/16-how-do-i-change-the-cache-locking-type-flock-vs-sem_get.md)_
+  _In order to use `sem_get()`, your installation of PHP must be compiled with the System V Semaphore extension. See: [System V IPC family of functions](http://php.net/manual/en/intro.sem.php) and [installation instructions](http://php.net/manual/en/sem.installation.php). See also: [How do I change the cache locking type?](https://github.com/megaoptim/rapid-cache/wiki/How-do-I-change-the-cache-locking-type)_
 - `flock()`; i.e., Advisory File Locking (**Rapid Cache default**). The benefits associated with this technique are compatibility and simplicity. In most cases, `flock()` is the best choice, because it does not require that PHP be compiled with support for Semaphores, and `flock()` is available across all Linux distros, and even works on Windows servers too.
 
   However, it is slightly less flexible when it comes to how much control that a hosting company (or server administrator) will have. Also, the use of `flock()` is really intended for specific files, not to lock an entire directory or a multiprocess application. It is also slightly slower, but not a huge difference in our tests. Overall, it's a very good alternative to Semaphores, and since it is a simpler/cleaner way to lock a mutex file, there are cases when it might even be preferred over `sem_get()`, even though it is technically less flexible than Semaphores are.
@@ -39,4 +39,4 @@ Ultimately, the advice presented by your hosting company _should_ be followed (h
 
 ## How Can I Choose the Locking Technique I Prefer?
 
-Please see: [How do I change the cache locking type?](https://github.com/megaoptim/rapid-cache-kb/blob/master/questions/16-how-do-i-change-the-cache-locking-type-flock-vs-sem_get.md)
+Please see: [How do I change the cache locking type?](https://github.com/megaoptim/rapid-cache/wiki/How-do-I-change-the-cache-locking-type)
