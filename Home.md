@@ -2,7 +2,7 @@ On this wiki you can find various Tutorials and Frequently asked questions.
 
 ### Tutorials
 
-1. [Clearing the Cache Dynamically](https://github.com/megaoptim/rapid-cache/wiki/Clearing-a-Specific-URL-via-PHP)
+1. [Clearing the Cache Dynamically](https://github.com/megaoptim/rapid-cache/wiki/Clearing-the-Cache-Dynamically)
 2. [Test in a Clean WordPress Installation](https://github.com/megaoptim/rapid-cache/wiki/Test-in-a-Clean-WordPress-Installation)
 3. [Use RAM (Memory) for your Cache Directory](https://github.com/megaoptim/rapid-cache/wiki/Use-RAM-Memory-for-your-Cache-Directory)
 4. [Recommended Nginx Configuration for Rapid Cache](https://github.com/megaoptim/rapid-cache/wiki/Recommended-Nginx-Configuration-for-Rapid-Cache)
