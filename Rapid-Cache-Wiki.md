@@ -1,25 +1,22 @@
-Rapid Cache Wiki Pages
-===========
-
 On this wiki you can find various Tutorials and Frequently asked questions.
 
 ### Tutorials
 
-1. [Clearing the Cache Dynamically](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/1-clearing-the-cache-dynamically.md)
-2. [Test in a Clean WordPress Installation](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/2-testing-rapid-cache-in-a-clean-wordpress-installation.md)
-3. [Use RAM (Memory) for your Cache Directory](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/3-use-ram-memory-for-your-cache-directory.md)
-4. [Recommended Nginx Configuration for Rapid Cache](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/4-recommended-nginx-configuration-for-rapid-cache.md)
-5. [Watered-Down Regex Syntax](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/5-watered-down-regex-syntax.md)
-6. [Verify if Rapid Cache is working](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/6-verify-if-rapid-cache-is-working.md)
-7. [Troubleshooting Rapid Cache](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/7-troubleshooting-rapid-cache.md)
-8. [Clearing a Specific URL via PHP](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/8-clear-specific-url-via-php.md)
-9. [Uninstalling Rapid Cache](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/9-uninstalling-rapid-cache.md)
-10. [Wipe Clear Purge Terminology](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/10-wipe-clear-purge-terminology.md)
-11. [Disabling Automatic Clear / Wipe Cache Routines](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/11-disabling-auto-clear-or-wipe-cache-routines.md)
-12. [Debugging Auto-Clear Routines](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/12-debugging-auto-clear-routines.md)
-13. [How do I define a WordPress temp directory?](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/13-define-wordpress-temp-directory.md)
-14. [Dynamic Version Salts](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/14-dynamic-version-salts.md)
-15. [Developer Hooks](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/15-developer-hooks.md)
+1. [Clearing the Cache Dynamically](https://github.com/megaoptim/rapid-cache/wiki/Clearing-a-Specific-URL-via-PHP)
+2. [Test in a Clean WordPress Installation](https://github.com/megaoptim/rapid-cache/wiki/Test-in-a-Clean-WordPress-Installation)
+3. [Use RAM (Memory) for your Cache Directory](https://github.com/megaoptim/rapid-cache/wiki/Use-RAM-Memory-for-your-Cache-Directory)
+4. [Recommended Nginx Configuration for Rapid Cache](https://github.com/megaoptim/rapid-cache/wiki/Recommended-Nginx-Configuration-for-Rapid-Cache)
+5. [Watered-Down Regex Syntax](https://github.com/megaoptim/rapid-cache/wiki/Watered-Down-Regex-Syntax)
+6. [Verify if Rapid Cache is working](https://github.com/megaoptim/rapid-cache/wiki/Verify-if-Rapid-Cache-is-working)
+7. [Troubleshooting Rapid Cache](https://github.com/megaoptim/rapid-cache/wiki/Troubleshooting-Rapid-Cache)
+8. [Clearing a Specific URL via PHP](https://github.com/megaoptim/rapid-cache/wiki/Clearing-a-Specific-URL-via-PHP)
+9. [Uninstalling Rapid Cache](https://github.com/megaoptim/rapid-cache/wiki/Uninstalling-Rapid-Cache)
+10. [Wipe Clear Purge Terminology](https://github.com/megaoptim/rapid-cache/wiki/Wipe-Clear-Purge-Terminology)
+11. [Disabling Automatic Clear / Wipe Cache Routines](https://github.com/megaoptim/rapid-cache/wiki/Disabling-Automatic-Clear---Wipe-Cache-Routines)
+12. [Debugging Auto-Clear Routines](https://github.com/megaoptim/rapid-cache/wiki/Debugging-Auto-Clear-Routines)
+13. [How do I define a WordPress temp directory?](https://github.com/megaoptim/rapid-cache/wiki/Defining-custom-WordPress-temp-directory)
+14. [Dynamic Version Salts](https://github.com/megaoptim/rapid-cache/wiki/Dynamic-Version-Salts)
+15. [Developer Hooks](https://github.com/megaoptim/rapid-cache/wiki/Developer-Hooks)
 
 
 ### FAQs
