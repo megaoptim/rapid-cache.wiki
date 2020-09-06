@@ -1,6 +1,6 @@
 Rapid Cache will add "HTML Notes" to the bottom of every page when it Rapid Cache enabled and you have the HTML Notes option enabled (enabled by default). To verify that Rapid Cache is enabled and the HTML Notes option is turned on, visit **Rapid Cache → Plugin Options → Enable/Disable**:
 
-[![Verify if enabled](/images/tutorials/6-1.jpg)](/images/tutorials/6-1.jpg)
+[![Verify if enabled](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-1.jpg)](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-1.jpg)
 
 Once you have verified that Rapid Cache is enabled and the HTML Notes option is turned on, you can logout of WordPress (caching is disabled for logged-in users by default, so you'll need to logout) and then visit the home page of your site and choose the "View Source" option in your browser:
 
@@ -11,7 +11,7 @@ Once you have verified that Rapid Cache is enabled and the HTML Notes option is 
 
 You'll want to scroll all the way to the bottom of the source and look for the HTML Notes added by Rapid Cache. They should look something like this:
 
-[![HTML Notes](/images/tutorials/6-2.jpg)](/images/tutorials/6-2.jpg)
+[![HTML Notes](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-2.jpg)](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-2.jpg)
 
 If you see "Rapid Cache fully functional", then you know Rapid Cache is enabled and working properly.
 
@@ -19,7 +19,7 @@ If you see "Rapid Cache fully functional", then you know Rapid Cache is enabled 
 
 If you don't see any HTML Notes added by Rapid Cache but you do see several empty lines where you'd expect to the see the notes, then you could have another plugin or another service stripping out HTML Notes from your site. CloudFlare is known to do this when the "Minify" option is enabled, for example.
 
-[![Blank lines](/images/tutorials/6-3.jpg)](/images/tutorials/6-3.jpg)
+[![Blank lines](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-3.jpg)](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/6-3.jpg)
 
 This does not mean that Rapid Cache isn't working. It just means that the HTML Notes that Rapid Cache adds for informational purposes are being stripped out. If you want to verify that Rapid Cache is actually working, you can temporarily disable any other "HTML Compression" or "Minify" options that you're running.
 

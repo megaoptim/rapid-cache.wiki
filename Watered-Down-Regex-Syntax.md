@@ -125,7 +125,7 @@ _**A note regarding `^` and `$`**: For XML Sitemap Patterns, `^` and `$` are alw
 
 ---
 
-![Clear Cache Options: Entering a Specific URL Pattern](/images/tutorials/5-1.png)
+![Clear Cache Options: Entering a Specific URL Pattern](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/5-1.png)
 
 
 This pattern will match all of these URLs and clear any cache files associated with those URLs:
