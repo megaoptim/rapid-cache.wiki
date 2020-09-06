@@ -1,6 +1,6 @@
-_Note: Rapid Cache stores its cache files for each page of your site based on the `PROTOCOL://HOST/URI` that it's caching. For more information about how Rapid Cache builds its cache files, please read [Branched Cache Structure](https://github.com/megaoptim/rapid-cache-kb/blob/master/questions/7-what-is-branched-cache-structure.md)._
+_Note: Rapid Cache stores its cache files for each page of your site based on the `PROTOCOL://HOST/URI` that it's caching. For more information about how Rapid Cache builds its cache files, please read [Branched Cache Structure](https://github.com/megaoptim/rapid-cache/wiki/What-is-the-Branched-Cache-Structure)._
 
-_Understanding how Rapid Cache builds cache files is a prerequisite to understanding how Dynamic Version Salts work; otherwise you will be confused by the details below. :-) Please give [this article](https://github.com/megaoptim/rapid-cache-kb/blob/master/questions/7-what-is-branched-cache-structure.md) a quick look-see before you read further._
+_Understanding how Rapid Cache builds cache files is a prerequisite to understanding how Dynamic Version Salts work; otherwise you will be confused by the details below. :-) Please give [this article](https://github.com/megaoptim/rapid-cache/wiki/What-is-the-Branched-Cache-Structure) a quick look-see before you read further._
 
 ## What is a "Dynamic Version Salt"?
 
@@ -18,7 +18,7 @@ The main Rapid Cache storage directory is located here: `/wp-content/cache/rapid
 .../cache/http/example-com/posts/funky-chicken.html
 ```
 
-*Nothing special here, this is how Rapid Cache works. See [Branched Cache Structure](https://github.com/megaoptim/rapid-cache-kb/blob/master/questions/7-what-is-branched-cache-structure.md).*
+*Nothing special here, this is how Rapid Cache works. See [Branched Cache Structure](https://github.com/megaoptim/rapid-cache/wiki/What-is-the-Branched-Cache-Structure).*
 
 ##### Spicing Things Up (Adding a Version Salt)
 
@@ -70,9 +70,9 @@ A Version Salt can be a single variable like `$_COOKIE['my_cookie']`, or it can 
 
 When using multiple variables, please separate them with a dot; i.e. [concatenate the strings with PHP](http://www.php.net/manual/en/language.operators.string.php). You could also build a hash if you like (optional); e.g. `md5($_COOKIE['my_cookie'].$_COOKIE['my_other_cookie'])`
 
-Other ideas might include Global Variables or Constants defined inside your [/wp-config.php](http://codex.wordpress.org/Editing_wp-config.php) file. For instance, `$GLOBALS['table_prefix']` is a popular one. Or the WordPress Constant `WPLANG`, or anything else you define yourself inside `/wp-config.php`
+Other ideas might include Global Variables or Constants defined inside your [/wp-config.php](https://wordpress.org/support/article/editing-wp-config-php/) file. For instance, `$GLOBALS['table_prefix']` is a popular one. Or the WordPress Constant `WPLANG`, or anything else you define yourself inside `/wp-config.php`
 
-*Just be sure that whatever you choose is available early-on; i.e. before Rapid Cache runs, so that it's available to be used in cache path formulation. For instance, something like `get_current_user_id()` would not work here, as this core WP function is not available to Rapid Cache when it checks for a Version Salt. If you happen to choose something that is not yet defined when Rapid Cache runs, you might produce an error on your site. See also, [this line of code in the WP core](https://github.com/WordPress/WordPress/blob/master/wp-settings.php#L64) to learn when Rapid Cache is loaded by WordPress.*
+*Just be sure that whatever you choose is available early-on; i.e. before Rapid Cache runs, so that it's available to be used in cache path formulation. For instance, something like `get_current_user_id()` would not work here, as this core WP function is not available to Rapid Cache when it checks for a Version Salt. If you happen to choose something that is not yet defined when Rapid Cache runs, you might produce an error on your site. See also, [this line of code in the WP core](https://github.com/WordPress/WordPress/blob/master/wp-settings.php#L49) to learn when Rapid Cache is loaded by WordPress.*
 
 #### Theme/Plugin Developers Integrating w/ Rapid Cache
 
