@@ -4,7 +4,7 @@ We receive many bug reports that are difficult and/or impossible to reproduce on
 
 **Reason**: WordPress offers you lots of options! As a site owner you have the ability to mix Rapid Cache with other plugins and a theme you like best. So the reason we are unable to reproduce the issue on our side? Your environment is slightly different than ours. Your WordPress installation has different plugins, it has had a different history, and it's probably running with a different theme too. Rapid Cache also writes cache files to the server and interacts with other server software quite frequently and your server-side configuration is likely different from ours.
 
-As you can imagine, testing every feature of Rapid Cache with every possible combination of plugins, and with each and every theme and server configuration that exists for WordPress — is simply not realistic. **We need common ground! In fact, [our policy](https://wpsharks.com/support-policy) is that we require it :-)**
+As you can imagine, testing every feature of Rapid Cache with every possible combination of plugins, and with each and every theme and server configuration that exists for WordPress — is simply not realistic. **We need common ground!**
 
 ## Reproduce Problems in a Clean WordPress Environment
 
