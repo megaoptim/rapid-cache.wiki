@@ -31,7 +31,7 @@ Also, all caching plugins are required to use the same `wp-content/advanced-cach
 
 You can make sure that Rapid Cache is the only plugin using the `advanced-cache.php` file by deactivating all other caching plugins, removing `define('WP_CACHE', TRUE);` from the top of your `wp-config.php` file (if it exists) and then deleting the `wp-content/advanced-cache.php` file. Once you've deleted the file, you can disable and then enable Rapid Cache (in **Dashboard → Rapid Cache → Plugin Options → Enable/Disable**) to have it rewrite the `advanced-cache.php` file.
 
-As a last-resort, you can try [manually uninstalling Rapid Cache](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/9-uninstalling-rapid-cache.md) and then reinstalling it.
+As a last-resort, you can try [manually uninstalling Rapid Cache](https://github.com/megaoptim/rapid-cache/wiki/Uninstalling-Rapid-Cache) and then reinstalling it.
 
 ## Nginx
 
