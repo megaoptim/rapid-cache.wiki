@@ -1,5 +1,3 @@
-# How do I customize IP address detection?
-
 When detecting the remote IP address, Rapid Cache uses the following lookup order, where each source is an array key in the [`$_SERVER` superglobal](http://php.net/manual/en/reserved.variables.server.php). We use the first public IPv4 or IPv6 address found in these headers, starting from the top and working down.
 
 ```text
