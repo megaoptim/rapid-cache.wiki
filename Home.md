@@ -48,3 +48,9 @@ On this wiki you can find various Tutorials and Frequently asked questions.
 
 * Original author [WP Sharks](https://wpsharks.com/)
 * Modified by MegaOptim, Darko Gjorgjijoski
+
+
+## License
+```
+GPLv2 +
+```
