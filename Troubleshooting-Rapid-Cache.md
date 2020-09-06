@@ -39,6 +39,6 @@ Rapid Cache supports the Nginx web server. If you're having issues, here are a f
 
 - If you have Zlib compression enabled, try disabling it.
 
-See also: [Recommended Nginx Configuration for Rapid Cache](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/4-recommended-nginx-configuration-for-rapid-cache.md)
+See also: [Recommended Nginx Configuration for Rapid Cache](https://github.com/megaoptim/rapid-cache/wiki/Recommended-Nginx-Configuration-for-Rapid-Cache)
 
 ![2016-03-11_07-45-39](https://raw.githubusercontent.com/wiki/megaoptim/rapid-cache/images/tutorials/7-1.png)
