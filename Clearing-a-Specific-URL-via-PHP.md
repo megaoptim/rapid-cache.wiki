@@ -8,7 +8,7 @@ _**Note:** Before you integrate any of the functions shown below, it's important
 
 ```php
 <?php
-rapid_cache::clearUrl('http://example.com/path/to/page/');
+rapidcache_clear_url_cache('http://example.com/path/to/page/');
 ```
 
 _The above will clear this specific URL from the cache._
@@ -19,7 +19,7 @@ The `rapid_cache::clearUrl()` function also supports [Watered-Down Regex Syntax]
 
 ```php
 <?php
-rapid_cache::clearUrl('http://example.com/post/**');
+rapidcache_clear_url_cache('http://example.com/post/**');
 ```
 
 _Clears all URLs that begin with `http://example.com/post/`_
@@ -30,29 +30,9 @@ _Clears all URLs that begin with `http://example.com/post/`_
 
 ```php
 <?php
-rapid_cache::clearPost(123);
+rapidcache_clear_post_cache(123);
 ```
 
 _The above will clear this specific Post ID from the cache._
 
 ---
-
-## Clearing a Specific User by User ID
-
-Whenever user-specific caching is enabled in your Rapid Cache configuration, each user can be associated with a version of the cache that is served only to that user while they are logged-in. This makes it possible for you to clear the entire cache for that specific user without impacting other visitors to the site, or other users who are also logged into the site.
-
-```php
-<?php
-rapid_cache::clearUser(123);
-```
-
-_The above will clear this specific User ID from the cache._
-
-## Clearing the Current User ID
-
-```php
-<?php
-rapid_cache::clearCurrentUser();
-```
-
-_The above will clear the current User ID from the cache; i.e., the user who is currently logged into the site whenever this API Function is called upon._
