@@ -26,4 +26,4 @@ If you're integrating Rapid Cache into a larger set of themes/plugins, we ask th
 
 ## How to Report Plugin/Theme Conflicts
 
-If you identify a conflict between Rapid Cache and another plugin, we would [love to hear about this](/support/)! While we cannot offer support for other 3rd-party themes/plugins, we do accept feedback. Theme/plugin conflicts are reviewed by our developers on a regular basis, and efforts to enhance compatibility are always underway. Thanks in advance for your patience!
+If you identify a conflict between Rapid Cache and another plugin, we would [love to hear about this](https://github.com/megaoptim/rapid-cache/issues)! While we cannot offer support for other 3rd-party themes/plugins, we do accept feedback. Theme/plugin conflicts are reviewed by our developers on a regular basis, and efforts to enhance compatibility are always underway. Thanks in advance for your patience!
