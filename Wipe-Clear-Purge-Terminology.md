@@ -32,6 +32,6 @@ _____
 
 **See also:**
 
-- [Disabling Automatic Clear / Wipe Cache Routines](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/12-disabling-auto-clear-or-wipe-cache-routines.md)
-- [Clearing the Cache Dynamically](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/1-clearing-the-cache-dynamically.md)
-- [What are the Clear Cache and Wipe Cache Routines?](https://github.com/megaoptim/rapid-cache-kb/blob/master/questions/7-what-are-the-clear-cache-and-wipe-cache-routines.md)
+- [Disabling Automatic Clear / Wipe Cache Routines](https://github.com/megaoptim/rapid-cache/wiki/Disabling-Automatic-Clear-or-Wipe-Cache-Routines)
+- [Clearing the Cache Dynamically](https://github.com/megaoptim/rapid-cache/wiki/Clearing-the-Cache-Dynamically)
+- [What are the Clear Cache and Wipe Cache Routines?](https://github.com/megaoptim/rapid-cache/wiki/What-are-the-clear-cache-and-wipe-cache-routines)
