@@ -11,7 +11,7 @@ By default, Rapid Cache uses the popular [flock](http://linux.die.net/man/2/floc
 However, if your server supports `sem_get()` (see: <http://php.net/manual/en/book.sem.php>) you can tell Rapid Cache to use a Semaphore instead. On some hosting platforms, the use of `flock()` may not work as expected (e.g., if you use NFS or a server cluster). Therefore, if you are having trouble, please [install the Semaphore extension for PHP](http://php.net/manual/en/sem.installation.php), and then make the following change to your Rapid Cache installation.
 
 Create this directory and file:
-`wp-content/mu-plugins/cc-cache-lock-type.php`
+`wp-content/mu-plugins/rc-cache-lock-type.php`
 
 ```php
 <?php

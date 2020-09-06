@@ -10,7 +10,7 @@ Please create the `wp-content/mu-plugins/` directory if it does not already exis
 
 ## Disabling 'Clear Cache' Routines
 
-Inside `wp-content/mu-plugins/` create this file: `cc-disable-auto-clear-cache-routines.php`:
+Inside `wp-content/mu-plugins/` create this file: `rc-disable-auto-clear-cache-routines.php`:
 
 ```php
 <?php
@@ -27,7 +27,7 @@ add_filter('rapid_cache_disable_auto_clear_cache_routines', '__return_true', 10,
 
 ## Disabling 'Wipe Cache' Routines
 
-Inside `wp-content/mu-plugins/` create this file: `cc-disable-auto-wipe-cache-routines.php`:
+Inside `wp-content/mu-plugins/` create this file: `rc-disable-auto-wipe-cache-routines.php`:
 
 ```php
 <?php
@@ -44,7 +44,7 @@ add_filter('rapid_cache_disable_auto_wipe_cache_routines', '__return_true', 10, 
 
 ## Disabling both the 'Clear Cache' and 'Wipe Cache' Routines
 
-Inside `wp-content/mu-plugins/` create this file: `cc-disable-auto-clear-wipe-cache-routines.php`:
+Inside `wp-content/mu-plugins/` create this file: `rc-disable-auto-clear-wipe-cache-routines.php`:
 
 ```php
 <?php
@@ -63,7 +63,7 @@ add_filter('rapid_cache_disable_auto_clear_cache_routines', '__return_true', 10,
 
 ## Disabling the 'Clear Cache' Routines on Plugin Activation/Deactivation
 
-Inside `wp-content/mu-plugins/` create this file: `cc-disable-auto-clear-wipe-cache-routines.php`:
+Inside `wp-content/mu-plugins/` create this file: `rc-disable-auto-clear-wipe-cache-routines.php`:
 
 ```php
 <?php

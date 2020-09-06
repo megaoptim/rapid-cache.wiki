@@ -4,7 +4,7 @@ If you are running the [Nginx Web Server](http://nginx.org), Rapid Cache will sh
 
 If you've already updated your server with the [recommended Nginx configuration](https://github.com/megaoptim/rapid-cache/wiki/Recommended-Nginx-Configuration-for-Rapid-Cache), then you're all set and you can safely ignore the notice. If you want to get rid of the notice completely, you can create a small [MU-Plugin](http://codex.wordpress.org/Must_Use_Plugins) to disable the message.
 
-Create this file and directory: `wp-content/mu-plugins/cc-disable-nginx-htaccess-notice.php`:
+Create this file and directory: `wp-content/mu-plugins/rc-disable-nginx-htaccess-notice.php`:
 
 ```php
 <?php

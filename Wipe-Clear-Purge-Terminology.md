@@ -2,13 +2,13 @@ This article explains the different terminologies used by Rapid Cache when refer
 
 ## Wipe
 
-To "**wipe**", is to delete ALL files in the cache directory, for all hosts. This includes, but is not limited to, all systematic `cc-` prefixed files in the main `wp-content/cache/rapid-cache/cache/cc-*` directory; and anything else for that matter. A full wipe of the cache can be performed by network admins on a MS network.
+To "**wipe**", is to delete ALL files in the cache directory, for all hosts. This includes, but is not limited to, all systematic `rc-` prefixed files in the main `wp-content/cache/rapid-cache/cache/rc-*` directory; and anything else for that matter. A full wipe of the cache can be performed by network admins on a MS network.
 
 A manual wipe is not necessary (or available) for standard WP installs in the Rapid Cache UI; it is only available when Rapid Cache is installed on a Multisite Network. That said, a full wipe is automatically performed by Rapid Cache on both standard and network installs whenever Rapid Cache options are changed, when the plugin is reactivated/upgraded; or when the plugin is deactivated and/or uninstalled. In the case of uninstalling, the entire Rapid Cache base directory is removed also; i.e. `wp-content/cache/rapid-cache`.
 
 ## Clear
 
-To "**clear**", is to delete cache files (in whole, or in part), for the current host; _excluding_ systematic `cc-` prefixed files in the main `wp-content/cache/rapid-cache/cache/cc-*` directory
+To "**clear**", is to delete cache files (in whole, or in part), for the current host; _excluding_ systematic `rc-` prefixed files in the main `wp-content/cache/rapid-cache/cache/rc-*` directory
 
 There are two types of "clearing" that CC deals with:
 
