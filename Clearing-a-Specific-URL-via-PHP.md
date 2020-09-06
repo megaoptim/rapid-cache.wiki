@@ -34,5 +34,3 @@ rapidcache_clear_post_cache(123);
 ```
 
 _The above will clear this specific Post ID from the cache._
-
----
