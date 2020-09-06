@@ -48,7 +48,7 @@ function clear_cache_for_page_url( ) {
 }
 ```
 
-You'll want to change `http://example.com/sample-page/` to the URL of the Page/Post whose cache you'd like to clear. Note that you can also use the [Watered-Down Regex Syntax](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/5-watered-down-regex-syntax.md) in this URL.
+You'll want to change `http://example.com/sample-page/` to the URL of the Page/Post whose cache you'd like to clear. Note that you can also use the [Watered-Down Regex Syntax](https://github.com/megaoptim/rapid-cache/wiki/Watered-Down-Regex-Syntax) in this URL.
 
 ### Clear a specific page cache when saving any post
 
