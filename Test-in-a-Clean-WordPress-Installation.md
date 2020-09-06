@@ -10,7 +10,7 @@ As you can imagine, testing every feature of Rapid Cache with every possible com
 
 Like most WordPress plugins, Rapid Cache was created, tested, and tuned on a default installation of WordPress. Therefore, we ask that you refrain from reporting a bug until you have been able to successfully reproduce the bug in a default installation of WordPress; i.e. an installation of WordPress where Rapid Cache is the only plugin that has ever been installed; and one where you are using a default theme for WordPress (Twenty Seventeen, Twenty Sixteen, Twenty Fifteen, etc). If you’re using any [Must-Use Plugins](http://codex.wordpress.org/Must_Use_Plugins), please remember to deactivate those as well.
 
-This will allow you to experience the intended behavior. If you find that the bug still exists, please [report it](/support/)! Most of the time though, bugs that exist in a live site cannot be reproduced once Rapid Cache is isolated. This is an indication that there is a theme/plugin conflict on your live site.
+This will allow you to experience the intended behavior. If you find that the bug still exists, please [report it](https://github.com/megaoptim/rapid-cache/issues)! Most of the time though, bugs that exist in a live site cannot be reproduced once Rapid Cache is isolated. This is an indication that there is a theme/plugin conflict on your live site.
 
 Starting from a clean installation is key. If you start from a clean installation where Rapid Cache behaves as expected, you can begin debugging your installation by adding one plugin and/or theme at a time, until you can successfully reproduce the issue; i.e., identify the conflicting plugin/theme.
 
