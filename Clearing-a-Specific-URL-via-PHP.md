@@ -15,7 +15,7 @@ _The above will clear this specific URL from the cache._
 
 ## Clearing Multiple URLs Matching a Pattern
 
-The `rapid_cache::clearUrl()` function also supports [Watered-Down Regex Syntax](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/5-watered-down-regex-syntax.md), making it easy to clear multiple URLs matching a pattern.
+The `rapidcache_clear_url_cache` function also supports [Watered-Down Regex Syntax](https://github.com/megaoptim/rapid-cache/wiki/Watered-Down-Regex-Syntax), making it easy to clear multiple URLs matching a pattern.
 
 ```php
 <?php
