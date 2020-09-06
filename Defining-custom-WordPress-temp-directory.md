@@ -17,4 +17,4 @@ define('WP_TEMP_DIR','/home/username/www/wp-content/temp');
 
 _Note: Replace `/home/username/www/wp-content/temp` with the full path to the temp directory on your server. Also, note that the line should be added above the line that says `/* That's all, stop editing! Happy blogging. */`_
 
-You can read more on the WordPress Codex about [Changing File Permissions](http://codex.wordpress.org/Changing_File_Permissions). If you need help creating the temp directory, setting file permissions, or updating your `wp-config.php` file, please contact your web host.
+You can read more on the WordPress Codex about [Changing File Permissions](https://wordpress.org/support/article/changing-file-permissions/). If you need help creating the temp directory, setting file permissions, or updating your `wp-config.php` file, please contact your web host.
