@@ -1,5 +1,3 @@
-# Developer Hooks
-
 Rapid Cache is very extendible and supports various developer hooks. Here are some examples:
 
 1. **Filter:** rapid_cache_ob_callback_filter
