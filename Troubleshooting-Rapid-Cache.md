@@ -1,6 +1,7 @@
-If Rapid Cache does not appear to be working see [How do I know if Rapid Cache is working?](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/6-verify-if-rapid-cache-is-working.md), this article will give you a few suggestions for what to check.
+If Rapid Cache does not appear to be working see [Verify if Rapid Cache is working
+](https://github.com/megaoptim/rapid-cache/wiki/Verify-if-Rapid-Cache-is-working), this article will give you a few suggestions for what to check.
 
-To rule out plugin or theme conflicts, we always recommend [Testing Rapid Cache in a Clean WordPress Installation](https://github.com/megaoptim/rapid-cache-kb/blob/master/tutorials/2-testing-rapid-cache-in-a-clean-wordpress-installation.md).
+To rule out plugin or theme conflicts, we always recommend [Testing Rapid Cache in a Clean WordPress Installation](https://github.com/megaoptim/rapid-cache/wiki/Test-in-a-Clean-WordPress-Installation).
 
 ## Incompatible Plugins
 
