@@ -23,6 +23,6 @@ To uninstall Rapid Cache via FTP, follow these steps:
     says `define(WP_CACHE, TRUE);`
 2.  Delete the `advanced-cache.php` file from inside `wp-content`
 3.  Delete the `rapid-cache` directory from inside`wp-content/plugins/`
-4.  Delete the `comet-cache` directory from inside `wp-content/cache/`
+4.  Delete the `rapid-cache` directory from inside `wp-content/cache/`
 
 The Rapid Cache plugin has now been removed. Note that removing the plugin manually does not erase any of the plugin options from within the WordPress database. To erase those options, you must disable Plugin Deletion Safeguards and Deactivate/Delete the plugin from the WordPress Dashboard.
